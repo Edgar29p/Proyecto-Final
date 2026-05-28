@@ -1,0 +1,11 @@
+scheduler,chunk,time_s
+static,0,3.3575
+static,1,3.3487
+static,4,3.3541
+dynamic,1,3.3789
+dynamic,4,3.3727
+dynamic,16,3.3657
+dynamic,64,3.3604
+guided,1,3.3636
+guided,4,3.3692
+guided,16,3.4007
